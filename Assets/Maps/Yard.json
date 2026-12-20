@@ -1,0 +1,43 @@
+{
+  "name": "Двор с препятствиями",
+  "worldWidth": 30,
+  "worldHeight": 18,
+  "garage": {
+    "x": 23,
+    "y": 6.5,
+    "width": 5,
+    "height": 4
+  },
+  "walls": [
+    {
+      "x": 8,
+      "y": 5,
+      "width": 3,
+      "height": 3
+    },
+    {
+      "x": 13,
+      "y": 11,
+      "width": 3.8,
+      "height": 2.5
+    },
+    {
+      "x": 19,
+      "y": 1,
+      "width": 2.5,
+      "height": 3
+    }
+  ],
+  "playerStart": {
+    "x": 3,
+    "y": 3,
+    "heading": 0.78539816,
+    "length": 2.2,
+    "width": 1.15,
+    "minRadius": 3.6,
+    "maxForwardSpeed": 4,
+    "maxReverseSpeed": 2,
+    "sensorRange": 8,
+    "initialDirection": 1
+  }
+}

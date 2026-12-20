@@ -1,0 +1,6 @@
+300 random pose pairs: Dubins endpoint equations OK
+open: 5 nodes, 26.94m, final (26.313999999999997, 8.500000000000005, -3.1415926535897927), no collisions on samples; 36.2s speed profile, 1 gear changes
+corridor: 20 nodes, 29.57m, final (26.314, 8.5, -3.141592653589793), no collisions on samples; 36.7s speed profile, 1 gear changes
+yard: 15 nodes, 29.44m, final (26.314, 8.500000000000002, -3.141592653589793), no collisions on samples; 40.6s speed profile, 1 gear changes
+added obstacle: 15 nodes, 47.28m, final (26.314, 8.500000000000007, -3.141592653589793), no collisions on samples; 63.7s speed profile, 1 gear changes
+blocked target: correctly rejected

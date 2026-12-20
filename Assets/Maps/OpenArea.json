@@ -1,0 +1,24 @@
+{
+  "name": "Открытая площадка",
+  "worldWidth": 30,
+  "worldHeight": 18,
+  "garage": {
+    "x": 23,
+    "y": 6.5,
+    "width": 5,
+    "height": 4
+  },
+  "walls": [],
+  "playerStart": {
+    "x": 4,
+    "y": 8.5,
+    "heading": 0,
+    "length": 2.2,
+    "width": 1.15,
+    "minRadius": 3.6,
+    "maxForwardSpeed": 4,
+    "maxReverseSpeed": 2,
+    "sensorRange": 8,
+    "initialDirection": 1
+  }
+}
